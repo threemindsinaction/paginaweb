@@ -1,0 +1,74 @@
+/*Reset General*/
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+/*Etilos generales*/
+body {
+  font-family:"Segoe UI", LOBSTER, Geneva, Verdrana, sans-serif;
+  background-color: #008080;
+  color: #C0C0C0;
+  line-height: 1.6;
+  padding: 20px;
+}
+/*Encabezados*/
+h1 {
+	font-size: 2.5rem;
+	color: #1b4f72;
+	text-align: center;
+	margin-bottom: 10px;
+}
+h2 {
+	font-size: 1.8rem;
+	color: #000000;
+	margin-top: 20px;
+	text-align: center;
+}
+h3 {
+	font-size: 1.2rem;
+	color: #000000;
+}
+/*Parrafos*/
+p {
+	text-align: center;
+	font-size: 1rem;
+	margin-bottom: 20px;
+}
+/*Lìnea Separada */
+hr {
+	border: 0;
+	height: 2px;
+	background: #ccc;
+	margin: 20px 0;
+}
+/*Tabla*/
+table {
+	width: 100%;
+	border-collapse: collapse;
+	background-color: #ffffff;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+th, td{
+	border: 1px solid #C0C0C0;
+	padding: 12px;
+	text-align: center;
+	vertical-align: middle;
+}
+th{
+	background-color: #C0C0C0;
+	color: white;
+}
+tr:nth-child(even) {
+	background-color: #800080;
+}
+img {
+	border-radius: 4px;
+}
+/*Pie de pagina*/
+footer, p:last-of-type {
+	text-align: center;
+	font-size: 0.9rem;
+	color: #000000;
+	margin-top: 40px;
+}
